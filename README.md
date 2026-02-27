@@ -23,5 +23,7 @@ Deployed an Ubuntu-based EC2 instance on AWS Free Tier and configured Nginx to h
 Website accessible via public IP. Demonstrates cloud deployment and server management skills.
 
 ## Screenshots
-- screenshots/terminal.png
-- screenshots/browser.png
+- <img width="1918" height="977" alt="server" src="https://github.com/user-attachments/assets/4ac918c4-26c7-4b43-82d5-cbd430ae80ba" />
+
+- <img width="1142" height="170" alt="SSH" src="https://github.com/user-attachments/assets/e31303fa-97f2-40d3-b218-61f996a497c6" />
+
